@@ -1,7 +1,7 @@
 # mainnet 
 | Assets | Contracts |
 |--------|----------|
-| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA8) |  
+| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |  
 | DefaultReverseResolver | [0xA2C122BE93b0074270ebeE7f6b7292C7deB45047](https://etherscan.io/address/0xA2C122BE93b0074270ebeE7f6b7292C7deB45047) |
 | DNSRegistrar | [0xB32cB5677a7C971689228EC835800432B339bA2B](https://etherscan.io/address/0xB32cB5677a7C971689228EC835800432B339bA2B) |
 | DNSSECImpl | [0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5](https://etherscan.io/address/0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5) |
