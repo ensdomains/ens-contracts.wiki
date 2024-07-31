@@ -37,7 +37,7 @@
 | ENSRegistry | [0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e](https://sepolia.etherscan.io/address/0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e) |
 | ETHRegistrarController | [0xFED6a969AaA60E4961FCD3EBF1A2e8913ac65B72](https://sepolia.etherscan.io/address/0xFED6a969AaA60E4961FCD3EBF1A2e8913ac65B72) |
 | ExponentialPremiumPriceOracle | [0x6810dbce73c67506f785a225f818b30d8f209aab](https://sepolia.etherscan.io/address/0x6810dbce73c67506f785a225f818b30d8f209aab) |
-| ExtendedDNSResolver | [0x0EF1aF80c24B681991d675176D9c07d8C9236B9a](https://sepolia.etherscan.io/address/0x0EF1aF80c24B681991d675176D9c07d8C9236B9a) |
+| ExtendedDNSResolver | [0xebD6b1881639E560BDB37f235DC34C88B9a16b6A](https://sepolia.etherscan.io/address/0xebD6b1881639E560BDB37f235DC34C88B9a16b6A) |
 | LegacyENSRegistry | [0x94f523b8261B815b87EFfCf4d18E6aBeF18d6e4b](https://sepolia.etherscan.io/address/0x94f523b8261B815b87EFfCf4d18E6aBeF18d6e4b) |
 | LegacyETHRegistrarController | [0x7e02892cfc2Bfd53a75275451d73cF620e793fc0](https://sepolia.etherscan.io/address/0x7e02892cfc2Bfd53a75275451d73cF620e793fc0) |
 | LegacyPublicResolver | [0x0CeEC524b2807841739D3B5E161F5bf1430FFA48](https://sepolia.etherscan.io/address/0x0CeEC524b2807841739D3B5E161F5bf1430FFA48) |
