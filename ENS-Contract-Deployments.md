@@ -24,7 +24,7 @@
 | StaticBulkRenewal | [0xa12159e5131b1eEf6B4857EEE3e1954744b5033A](https://etherscan.io/address/0xa12159e5131b1eEf6B4857EEE3e1954744b5033A) |
 | StaticMetadataService | [0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7](https://etherscan.io/address/0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7) |
 | TLDPublicSuffixList | [0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C](https://etherscan.io/address/0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C) |
-| UniversalResolver | [0x50Eb7A57C17e0E97EaC1B366b1Ea673Ec2BbDa61](https://etherscan.io/address/0x50Eb7A57C17e0E97EaC1B366b1Ea673Ec2BbDa61) |
+| UniversalResolver | [0x64969fb44091A7E5fA1213D30D7A7e8488edf693](https://etherscan.io/address/0x64969fb44091A7E5fA1213D30D7A7e8488edf693) |
 # sepolia 
 | Assets | Contracts |
 |--------|----------|
