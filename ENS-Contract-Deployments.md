@@ -24,7 +24,7 @@
 | StaticBulkRenewal | [0xa12159e5131b1eEf6B4857EEE3e1954744b5033A](https://etherscan.io/address/0xa12159e5131b1eEf6B4857EEE3e1954744b5033A) |
 | StaticMetadataService | [0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7](https://etherscan.io/address/0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7) |
 | TLDPublicSuffixList | [0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C](https://etherscan.io/address/0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C) |
-| UniversalResolver | [0xe7b39428aBa5040D47915ABFB0d2f566d508b316](https://etherscan.io/address/0xe7b39428aBa5040D47915ABFB0d2f566d508b316) |
+| UniversalResolver | [0xaBd80E8a13596fEeA40Fd26fD6a24c3fe76F05fB](https://etherscan.io/address/0xaBd80E8a13596fEeA40Fd26fD6a24c3fe76F05fB) |
 # sepolia 
 | Assets | Contracts |
 |--------|----------|
@@ -57,7 +57,7 @@
 | StaticMetadataService | [0x2e9736e109a2745628a5915983f8d9172414f1ac](https://sepolia.etherscan.io/address/0x2e9736e109a2745628a5915983f8d9172414f1ac) |
 | TestUnwrap | [0xCAB401f869793d7A2238FD9dF780Cd647BE71D15](https://sepolia.etherscan.io/address/0xCAB401f869793d7A2238FD9dF780Cd647BE71D15) |
 | TLDPublicSuffixList | [0x670CA7456Be604B5d5361a20B784Aecd23ac514b](https://sepolia.etherscan.io/address/0x670CA7456Be604B5d5361a20B784Aecd23ac514b) |
-| UniversalResolver | [0x7642F12925D536bFD188AaB2da3b77ebd2Edce56](https://sepolia.etherscan.io/address/0x7642F12925D536bFD188AaB2da3b77ebd2Edce56) |
+| UniversalResolver | [0xb7B7DAdF4D42a08B3eC1d3A1079959Dfbc8CFfCC](https://sepolia.etherscan.io/address/0xb7B7DAdF4D42a08B3eC1d3A1079959Dfbc8CFfCC) |
 # holesky
 | Assets | Contracts |
 |--------|----------|
@@ -89,4 +89,4 @@
 | StaticBulkRenewal | [0xbc4cfB363F948E64Cd73Da6438F64CB37E2e33d1](https://hoelsky.etherscan.io/address/0xbc4cfB363F948E64Cd73Da6438F64CB37E2e33d1) |
 | StaticMetadataService | [0x14872c16523CAc7BFbFf19ACb88611CcC823FD68](https://hoelsky.etherscan.io/address/0x14872c16523CAc7BFbFf19ACb88611CcC823FD68) |
 | TestUnwrap | [0x2D96374e816a3bF862666eFc0794EE656580889f](https://hoelsky.etherscan.io/address/0x2D96374e816a3bF862666eFc0794EE656580889f) |
-| UniversalResolver | [0x63708B40F3F4F604a94875d8e90B01139AeD5461](https://hoelsky.etherscan.io/address/0x63708B40F3F4F604a94875d8e90B01139AeD5461) |
+| UniversalResolver | [0xE3f3174Fc2F2B17644cD2dBaC3E47Bc82AE0Cf81](https://hoelsky.etherscan.io/address/0xE3f3174Fc2F2B17644cD2dBaC3E47Bc82AE0Cf81) |
