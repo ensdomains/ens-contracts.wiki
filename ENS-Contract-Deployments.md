@@ -1,7 +1,7 @@
 # mainnet 
 | Assets | Contracts |
 |--------|----------|
-| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |  
+| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |
 | DefaultReverseResolver | [0xA2C122BE93b0074270ebeE7f6b7292C7deB45047](https://etherscan.io/address/0xA2C122BE93b0074270ebeE7f6b7292C7deB45047) |
 | DNSRegistrar | [0xB32cB5677a7C971689228EC835800432B339bA2B](https://etherscan.io/address/0xB32cB5677a7C971689228EC835800432B339bA2B) |
 | DNSSECImpl | [0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5](https://etherscan.io/address/0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5) |
@@ -28,7 +28,7 @@
 # sepolia 
 | Assets | Contracts |
 |--------|----------|
-| BaseRegistrarImplementation | [0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85](https://sepolia.etherscan.io/address/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85) |  
+| BaseRegistrarImplementation | [0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85](https://sepolia.etherscan.io/address/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85) |
 | DNSRegistrar | [0x5a07C75Ae469Bf3ee2657B588e8E6ABAC6741b4f](https://sepolia.etherscan.io/address/0x5a07C75Ae469Bf3ee2657B588e8E6ABAC6741b4f) |
 | DNSSECImpl | [0xe62E4b6cE018Ad6e916fcC24545e20a33b9d8653](https://sepolia.etherscan.io/address/0xe62E4b6cE018Ad6e916fcC24545e20a33b9d8653) |
 | DummyAlgorithm | [0x9f71e0eb3DdaD8187638ba5893Df04a87b463329](https://sepolia.etherscan.io/address/0x9f71e0eb3DdaD8187638ba5893Df04a87b463329) |
@@ -61,7 +61,7 @@
 # holesky
 | Assets | Contracts |
 |--------|----------|
-| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://holesky.etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |  
+| BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://holesky.etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |
 | DNSRegistrar | [0x458d278AEd4cE82BAeC384170f39198b01B8351c](https://holesky.etherscan.io/address/0x458d278AEd4cE82BAeC384170f39198b01B8351c) |
 | DNSSECImpl | [0x283af0b28c62c092c9727f1ee09c02ca627eb7f5](https://holesky.etherscan.io/address/0x283af0b28c62c092c9727f1ee09c02ca627eb7f5) |
 | DummyAlgorithm | [0xfc8965a60CE02dAA5174A09b7624972D409Dc714](https://holesky.etherscan.io/address/0xfc8965a60CE02dAA5174A09b7624972D409Dc714) |
