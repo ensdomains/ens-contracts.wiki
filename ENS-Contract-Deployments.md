@@ -33,6 +33,7 @@
 | StaticMetadataService | [0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7](https://etherscan.io/address/0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7) |
 | TLDPublicSuffixList | [0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C](https://etherscan.io/address/0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C) |
 | UniversalResolver | [0xED73a03F19e8D849E44a39252d222c6ad5217E1e](https://etherscan.io/address/0xED73a03F19e8D849E44a39252d222c6ad5217E1e) |
+| WrappedETHRegistrarController | [0x253553366Da8546fC250F225fe3d25d0C782303b](https://etherscan.io/address/0x253553366Da8546fC250F225fe3d25d0C782303b) |
 # sepolia
 | Assets | Contracts |
 |--------|----------|
