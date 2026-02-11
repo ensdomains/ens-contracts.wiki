@@ -22,8 +22,10 @@
 | PublicResolver | [0xF29100983E058B709F3D539b0c765937B804AC15](https://etherscan.io/address/0xF29100983E058B709F3D539b0c765937B804AC15) |
 | RSASHA1Algorithm | [0x6ca8624Bc207F043D140125486De0f7E624e37A1](https://etherscan.io/address/0x6ca8624Bc207F043D140125486De0f7E624e37A1) |
 | RSASHA256Algorithm | [0x9D1B5a639597f558bC37Cf81813724076c5C1e96](https://etherscan.io/address/0x9D1B5a639597f558bC37Cf81813724076c5C1e96) |
+| RegistrarSecurityController | [0x7dd4d97653a67c2fd7fba0a84825ec09524d4e1b](https://etherscan.io/address/0x7dd4d97653a67c2fd7fba0a84825ec09524d4e1b) |
 | ReverseRegistrar | [0xa58E81fe9b61B5c3fE2AFD33CF304c454AbFc7Cb](https://etherscan.io/address/0xa58E81fe9b61B5c3fE2AFD33CF304c454AbFc7Cb) |
 | Root | [0xaB528d626EC275E3faD363fF1393A41F581c5897](https://etherscan.io/address/0xaB528d626EC275E3faD363fF1393A41F581c5897) |
+| RootSecurityController | [0x95123b1ec97df0d3c52c728ab38fbbb7a3ca6da6](https://etherscan.io/address/0x95123b1ec97df0d3c52c728ab38fbbb7a3ca6da6) |
 | SHA1Digest | [0x9c9fcEa62bD0A723b62A2F1e98dE0Ee3df813619](https://etherscan.io/address/0x9c9fcEa62bD0A723b62A2F1e98dE0Ee3df813619) |
 | SHA1NSEC3Digest | [0x849851A7683cfF52De5F50C712C0606FEf6A3e8f](https://etherscan.io/address/0x849851A7683cfF52De5F50C712C0606FEf6A3e8f) |
 | SHA256Digest | [0xCFe6edBD47a032585834A6921D1d05CB70FcC36d](https://etherscan.io/address/0xCFe6edBD47a032585834A6921D1d05CB70FcC36d) |
