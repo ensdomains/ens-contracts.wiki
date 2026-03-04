@@ -18,10 +18,10 @@
 | NameWrapper | [0xD4416b13d2b3a9aBae7AcD5D6C2BbDBE25686401](https://etherscan.io/address/0xD4416b13d2b3a9aBae7AcD5D6C2BbDBE25686401) |
 | OffchainDNSResolver | [0xF142B308cF687d4358410a4cB885513b30A42025](https://etherscan.io/address/0xF142B308cF687d4358410a4cB885513b30A42025) |
 | OptimismReverseResolver | [0xF9Edb1A21867aC11b023CE34Abad916D29aBF107](https://etherscan.io/address/0xF9Edb1A21867aC11b023CE34Abad916D29aBF107) |
-| P256SHA256Algorithm | [0x0faa24e538bA4620165933f68a9d142f79A68091](https://etherscan.io/address/0x0faa24e538bA4620165933f68a9d142f79A68091) |
+| P256SHA256Algorithm | [0xb091c4f6fac16edda5ee1e0f4738f80011905878](https://etherscan.io/address/0xb091c4f6fac16edda5ee1e0f4738f80011905878) |
 | PublicResolver | [0xF29100983E058B709F3D539b0c765937B804AC15](https://etherscan.io/address/0xF29100983E058B709F3D539b0c765937B804AC15) |
-| RSASHA1Algorithm | [0x6ca8624Bc207F043D140125486De0f7E624e37A1](https://etherscan.io/address/0x6ca8624Bc207F043D140125486De0f7E624e37A1) |
-| RSASHA256Algorithm | [0x9D1B5a639597f558bC37Cf81813724076c5C1e96](https://etherscan.io/address/0x9D1B5a639597f558bC37Cf81813724076c5C1e96) |
+| RSASHA1Algorithm | [0x58e0383e21f25dab957f6664240445a514e9f5e8](https://etherscan.io/address/0x58e0383e21f25dab957f6664240445a514e9f5e8) |
+| RSASHA256Algorithm | [0xaee0e2c4d5ab2fc164c8b0cc8d3118c1c752c95e](https://etherscan.io/address/0xaee0e2c4d5ab2fc164c8b0cc8d3118c1c752c95e) |
 | RegistrarSecurityController | [0x7dd4d97653a67c2fd7fba0a84825ec09524d4e1b](https://etherscan.io/address/0x7dd4d97653a67c2fd7fba0a84825ec09524d4e1b) |
 | ReverseRegistrar | [0xa58E81fe9b61B5c3fE2AFD33CF304c454AbFc7Cb](https://etherscan.io/address/0xa58E81fe9b61B5c3fE2AFD33CF304c454AbFc7Cb) |
 | Root | [0xaB528d626EC275E3faD363fF1393A41F581c5897](https://etherscan.io/address/0xaB528d626EC275E3faD363fF1393A41F581c5897) |
@@ -63,10 +63,10 @@
 | OffchainDNSResolver | [0x179be112b24ad4cfc392ef8924dfa08c20ad8583](https://sepolia.etherscan.io/address/0x179be112b24ad4cfc392ef8924dfa08c20ad8583) |
 | OptimismReverseResolver | [0xc9Ae189772BD48e01410AB3Be933637ee9D3AA5f](https://sepolia.etherscan.io/address/0xc9Ae189772BD48e01410AB3Be933637ee9D3AA5f) |
 | OwnedResolver | [0x15222A1C2Bf3A4c24eAd1634B8Ee399fd95c3aaf](https://sepolia.etherscan.io/address/0x15222A1C2Bf3A4c24eAd1634B8Ee399fd95c3aaf) |
-| P256SHA256Algorithm | [0x5C4Eb1af37a535A8E733Df47a291aAC6fC80E497](https://sepolia.etherscan.io/address/0x5C4Eb1af37a535A8E733Df47a291aAC6fC80E497) |
+| P256SHA256Algorithm | [0x034262be25dc0e304e04e111f2a6bf1dbf1e260f](https://sepolia.etherscan.io/address/0x034262be25dc0e304e04e111f2a6bf1dbf1e260f) |
 | PublicResolver | [0xE99638b40E4Fff0129D56f03b55b6bbC4BBE49b5](https://sepolia.etherscan.io/address/0xE99638b40E4Fff0129D56f03b55b6bbC4BBE49b5) |
 | RSASHA1Algorithm | [0x8FD4107AE8b27B9A83E0BF312Ce414DeEa04Fe94](https://sepolia.etherscan.io/address/0x8FD4107AE8b27B9A83E0BF312Ce414DeEa04Fe94) |
-| RSASHA256Algorithm | [0xd63a22BB8076022373E0577E10e3585A53B3b9Ce](https://sepolia.etherscan.io/address/0xd63a22BB8076022373E0577E10e3585A53B3b9Ce) |
+| RSASHA256Algorithm | [0xa1fdd748479064bc4386ff8af7ea14da8760172b](https://sepolia.etherscan.io/address/0xa1fdd748479064bc4386ff8af7ea14da8760172b) |
 | ReverseRegistrar | [0xA0a1AbcDAe1a2a4A2EF8e9113Ff0e02DD81DC0C6](https://sepolia.etherscan.io/address/0xA0a1AbcDAe1a2a4A2EF8e9113Ff0e02DD81DC0C6) |
 | Root | [0xDaaF96c344f63131acadD0Ea35170E7892d3dfBA](https://sepolia.etherscan.io/address/0xDaaF96c344f63131acadD0Ea35170E7892d3dfBA) |
 | SHA1Digest | [0x0e3656B31D7b1DD662cCf73C0547A73e5dD79B71](https://sepolia.etherscan.io/address/0x0e3656B31D7b1DD662cCf73C0547A73e5dD79B71) |
