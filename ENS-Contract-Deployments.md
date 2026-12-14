@@ -5,8 +5,8 @@
 | BaseRegistrarImplementation | [0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85](https://etherscan.io/address/0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85) |
 | BaseReverseResolver | [0xc800DBc8ff9796E58EfBa2d7b35028DdD1997E5e](https://etherscan.io/address/0xc800DBc8ff9796E58EfBa2d7b35028DdD1997E5e) |
 | BatchGatewayProvider | [0xd1E3FAc3837b85437530B8B5244E4deF43219C04](https://etherscan.io/address/0xd1E3FAc3837b85437530B8B5244E4deF43219C04) |
-| DNSRegistrar | [0xB32cB5677a7C971689228EC835800432B339bA2B](https://etherscan.io/address/0xB32cB5677a7C971689228EC835800432B339bA2B) |
-| DNSSECImpl | [0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5](https://etherscan.io/address/0x0fc3152971714E5ed7723FAFa650F86A4BaF30C5) |
+| DNSRegistrar | [0x084462610a20efbdb686b30fe587eca0e234d2ef](https://etherscan.io/address/0x084462610a20efbdb686b30fe587eca0e234d2ef) |
+| DNSSECImpl | [0x668ad4467129d49ecbe6274d95197797c0e262aa](https://etherscan.io/address/0x668ad4467129d49ecbe6274d95197797c0e262aa) |
 | DefaultReverseRegistrar | [0x283F227c4Bd38ecE252C4Ae7ECE650B0e913f1f9](https://etherscan.io/address/0x283F227c4Bd38ecE252C4Ae7ECE650B0e913f1f9) |
 | DefaultReverseResolver | [0xA7d635c8de9a58a228AA69353a1699C7Cc240DCF](https://etherscan.io/address/0xA7d635c8de9a58a228AA69353a1699C7Cc240DCF) |
 | ENSRegistry | [0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e](https://etherscan.io/address/0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e) |
@@ -16,7 +16,7 @@
 | LineaReverseResolver | [0x0Ce08a41bdb10420FB5Cac7Da8CA508EA313aeF8](https://etherscan.io/address/0x0Ce08a41bdb10420FB5Cac7Da8CA508EA313aeF8) |
 | MigrationHelper | [0xeA6407e845Bf7a462FBdb3584728a9f617dA7FE9](https://etherscan.io/address/0xeA6407e845Bf7a462FBdb3584728a9f617dA7FE9) |
 | NameWrapper | [0xD4416b13d2b3a9aBae7AcD5D6C2BbDBE25686401](https://etherscan.io/address/0xD4416b13d2b3a9aBae7AcD5D6C2BbDBE25686401) |
-| OffchainDNSResolver | [0xF142B308cF687d4358410a4cB885513b30A42025](https://etherscan.io/address/0xF142B308cF687d4358410a4cB885513b30A42025) |
+| OffchainDNSResolver | [0xa4a2d86b30896fe5c4f2a7f2ee0bde3dbff26924](https://etherscan.io/address/0xa4a2d86b30896fe5c4f2a7f2ee0bde3dbff26924) |
 | OptimismReverseResolver | [0xF9Edb1A21867aC11b023CE34Abad916D29aBF107](https://etherscan.io/address/0xF9Edb1A21867aC11b023CE34Abad916D29aBF107) |
 | P256SHA256Algorithm | [0xb091c4f6fac16edda5ee1e0f4738f80011905878](https://etherscan.io/address/0xb091c4f6fac16edda5ee1e0f4738f80011905878) |
 | PublicResolver | [0xF29100983E058B709F3D539b0c765937B804AC15](https://etherscan.io/address/0xF29100983E058B709F3D539b0c765937B804AC15) |
