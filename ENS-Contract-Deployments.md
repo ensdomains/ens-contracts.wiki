@@ -34,7 +34,6 @@
 | StaticBulkRenewal | [0xc649947a460B135e6B9a70Ee2FB429aDBB529290](https://etherscan.io/address/0xc649947a460B135e6B9a70Ee2FB429aDBB529290) |
 | StaticMetadataService | [0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7](https://etherscan.io/address/0x3A368e3D5F19aF3DE594A9fC2CFfc6e256a616c7) |
 | TLDPublicSuffixList | [0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C](https://etherscan.io/address/0x7A72fEFd970A7726c4823623d88E9f3eFA1c300C) |
-| UniversalResolver | [0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe](https://etherscan.io/address/0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe) |
 | WrappedETHRegistrarController | [0x253553366Da8546fC250F225fe3d25d0C782303b](https://etherscan.io/address/0x253553366Da8546fC250F225fe3d25d0C782303b) |
 # sepolia
 | Assets | Contracts |
@@ -43,8 +42,8 @@
 | BaseRegistrarImplementation | [0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85](https://sepolia.etherscan.io/address/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85) |
 | BaseReverseResolver | [0xaF3b3f636bE80b6709F5Bd3A374d6ac0D0a7c7aA](https://sepolia.etherscan.io/address/0xaF3b3f636bE80b6709F5Bd3A374d6ac0D0a7c7aA) |
 | BatchGatewayProvider | [0xE4e7245716d12D0F6AeA01DFe0E635C43D7D083c](https://sepolia.etherscan.io/address/0xE4e7245716d12D0F6AeA01DFe0E635C43D7D083c) |
-| DNSRegistrar | [0x5a07C75Ae469Bf3ee2657B588e8E6ABAC6741b4f](https://sepolia.etherscan.io/address/0x5a07C75Ae469Bf3ee2657B588e8E6ABAC6741b4f) |
-| DNSSECImpl | [0xe62E4b6cE018Ad6e916fcC24545e20a33b9d8653](https://sepolia.etherscan.io/address/0xe62E4b6cE018Ad6e916fcC24545e20a33b9d8653) |
+| DNSRegistrar | [0xfa7c20af99de4b4ef91c9591d4d7c68e0986e6da](https://sepolia.etherscan.io/address/0xfa7c20af99de4b4ef91c9591d4d7c68e0986e6da) |
+| DNSSECImpl | [0xe634932ea96ee07a3461c6c78968928a56bd39ec](https://sepolia.etherscan.io/address/0xe634932ea96ee07a3461c6c78968928a56bd39ec) |
 | DefaultReverseRegistrar | [0x4F382928805ba0e23B30cFB75fC9E848e82DFD47](https://sepolia.etherscan.io/address/0x4F382928805ba0e23B30cFB75fC9E848e82DFD47) |
 | DefaultReverseResolver | [0x9DC60e7BD81cCc96774C55214fF389D42Ae5E9Ac](https://sepolia.etherscan.io/address/0x9DC60e7BD81cCc96774C55214fF389D42Ae5E9Ac) |
 | DummyAlgorithm | [0x2c21146873b5bce5b9a8a441124e01981d95a831](https://sepolia.etherscan.io/address/0x2c21146873b5bce5b9a8a441124e01981d95a831) |
@@ -60,7 +59,7 @@
 | LineaReverseResolver | [0x083dA1Dbc0F379ccda6AC81A934207c3D8a8a205](https://sepolia.etherscan.io/address/0x083dA1Dbc0F379ccda6AC81A934207c3D8a8a205) |
 | MigrationHelper | [0x6EAE7487659cCb3892248149a934f32dfB259485](https://sepolia.etherscan.io/address/0x6EAE7487659cCb3892248149a934f32dfB259485) |
 | NameWrapper | [0x0635513f179D50A207757E05759CbD106d7dFcE8](https://sepolia.etherscan.io/address/0x0635513f179D50A207757E05759CbD106d7dFcE8) |
-| OffchainDNSResolver | [0x179be112b24ad4cfc392ef8924dfa08c20ad8583](https://sepolia.etherscan.io/address/0x179be112b24ad4cfc392ef8924dfa08c20ad8583) |
+| OffchainDNSResolver | [0xf0eb552382ee3107e916d1943ad435e6dc487e6c](https://sepolia.etherscan.io/address/0xf0eb552382ee3107e916d1943ad435e6dc487e6c) |
 | OptimismReverseResolver | [0xc9Ae189772BD48e01410AB3Be933637ee9D3AA5f](https://sepolia.etherscan.io/address/0xc9Ae189772BD48e01410AB3Be933637ee9D3AA5f) |
 | OwnedResolver | [0x15222A1C2Bf3A4c24eAd1634B8Ee399fd95c3aaf](https://sepolia.etherscan.io/address/0x15222A1C2Bf3A4c24eAd1634B8Ee399fd95c3aaf) |
 | P256SHA256Algorithm | [0x034262be25dc0e304e04e111f2a6bf1dbf1e260f](https://sepolia.etherscan.io/address/0x034262be25dc0e304e04e111f2a6bf1dbf1e260f) |
@@ -77,4 +76,3 @@
 | StaticMetadataService | [0xb69D3FCB08042e50b6414a8AaE74c5227c318784](https://sepolia.etherscan.io/address/0xb69D3FCB08042e50b6414a8AaE74c5227c318784) |
 | TLDPublicSuffixList | [0x670CA7456Be604B5d5361a20B784Aecd23ac514b](https://sepolia.etherscan.io/address/0x670CA7456Be604B5d5361a20B784Aecd23ac514b) |
 | TestUnwrap | [0xB17105547ED99c1509E34dBDcDb847e17118A070](https://sepolia.etherscan.io/address/0xB17105547ED99c1509E34dBDcDb847e17118A070) |
-| UniversalResolver | [0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe](https://sepolia.etherscan.io/address/0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe) |
